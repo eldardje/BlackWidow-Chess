@@ -1,0 +1,59 @@
+ID,Side,Purpose,FEN,Setup moves,Condition,Expected path,Actual path,Oracle KS legal,Oracle QS legal,BlackWidow KS status,BlackWidow QS status,Result
+G01W,W,Prime path TR,4k3/8/8/8/8/8/8/R3K2R w - - 0 1,,No castling rights in FEN,1-2,1-2,False,False,NO_MOVE,NO_MOVE,Pass
+G01B,B,Prime path TR,r3k2r/8/8/8/8/8/8/4K3 b - - 0 1,,No castling rights in FEN,1-2,1-2,False,False,NO_MOVE,NO_MOVE,Pass
+G02W,W,Prime path TR,4k3/8/8/8/8/8/8/R3K2R w KQ - 0 1,e1d1 e8d8 d1e1 d8e8,King moved and returned (rights lost),1-2,1-2,False,False,NO_MOVE,NO_MOVE,Pass
+G02B,B,Prime path TR,r3k2r/8/8/8/8/8/8/4K3 b kq - 0 1,e8d8 e1d1 d8e8 d1e1,King moved and returned (rights lost),1-2,1-2,False,False,NO_MOVE,NO_MOVE,Pass
+G03W,W,Prime path TR,4k3/8/8/8/8/8/8/R2K3R w KQ - 0 1,,Rights held but king not on e1,1-3-14,1-3-14,False,False,NO_MOVE,NO_MOVE,Pass
+G03B,B,Prime path TR,r2k3r/8/8/8/8/8/8/4K3 b kq - 0 1,,Rights held but king not on e1,1-3-14,1-3-14,False,False,NO_MOVE,NO_MOVE,Pass
+G04W,W,Prime path TR,4k3/8/8/8/8/8/8/RN2K1NR w KQ - 0 1,,f1/g1 occupied; b1/c1/d1 occupied,1-3-4-9-14,1-3-4-9-14,False,False,NO_MOVE,NO_MOVE,Pass
+G04B,B,Prime path TR,rn2k1nr/8/8/8/8/8/8/4K3 b kq - 0 1,,f1/g1 occupied; b1/c1/d1 occupied,1-3-4-9-14,1-3-4-9-14,False,False,NO_MOVE,NO_MOVE,Pass
+G05W,W,Prime path TR,4k3/8/8/8/8/8/8/4K1NR w KQ - 0 1,,f1/g1 occupied; a1 rook missing,1-3-4-9-10-14,1-3-4-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G05B,B,Prime path TR,4k1nr/8/8/8/8/8/8/4K3 b kq - 0 1,,f1/g1 occupied; a1 rook missing,1-3-4-9-10-14,1-3-4-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G06W,W,Prime path TR,4k3/8/8/3r4/8/8/8/R3K1NR w KQ - 0 1,,f1/g1 occupied; d1 attacked,1-3-4-9-10-11-14,1-3-4-9-10-11-14,False,False,NO_MOVE,NO_MOVE,Pass
+G06B,B,Prime path TR,r3k1nr/8/8/8/3R4/8/8/4K3 b kq - 0 1,,f1/g1 occupied; d1 attacked,1-3-4-9-10-14,1-3-4-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G07W,W,Prime path TR,4k3/8/8/8/8/8/4p3/R3K1NR w KQ - 0 1,,f1/g1 occupied; enemy pawn on e2,1-3-4-9-10-11-12-14,1-3-4-9-10-11-12-14,False,False,NO_MOVE,NO_MOVE,Pass
+G07B,B,Prime path TR,r3k1nr/4P3/8/8/8/8/8/4K3 b kq - 0 1,,f1/g1 occupied; enemy pawn on e2,1-3-4-9-10-12-14,1-3-4-9-10-12-14,False,False,NO_MOVE,NO_MOVE,Pass
+G08W,W,Prime path TR,4k3/8/8/8/8/8/8/R3K1NR w KQ - 0 1,,f1/g1 occupied; queen side castle added,1-3-4-9-10-11-12-13-14,1-3-4-9-10-11-12-13-14,False,True,NO_MOVE,DONE,Pass
+G08B,B,Prime path TR,r3k1nr/8/8/8/8/8/8/4K3 b kq - 0 1,,f1/g1 occupied; queen side castle added,1-3-4-9-10-12-13-14,1-3-4-9-10-12-13-14,False,True,NO_MOVE,DONE,Pass
+G09W,W,Prime path TR,4k3/8/8/8/8/8/8/RN2K3 w KQ - 0 1,,h1 rook missing; b1/c1/d1 occupied,1-3-4-5-9-14,1-3-4-5-9-14,False,False,NO_MOVE,NO_MOVE,Pass
+G09B,B,Prime path TR,rn2k3/8/8/8/8/8/8/4K3 b kq - 0 1,,h1 rook missing; b1/c1/d1 occupied,1-3-4-5-9-14,1-3-4-5-9-14,False,False,NO_MOVE,NO_MOVE,Pass
+G10W,W,Prime path TR,4k3/8/8/8/8/8/8/4K3 w KQ - 0 1,,h1 rook missing; a1 rook missing,1-3-4-5-9-10-14,1-3-4-5-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G10B,B,Prime path TR,4k3/8/8/8/8/8/8/4K3 b kq - 0 1,,h1 rook missing; a1 rook missing,1-3-4-5-9-10-14,1-3-4-5-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G11W,W,Prime path TR,4k3/8/8/3r4/8/8/8/R3K3 w KQ - 0 1,,h1 rook missing; d1 attacked,1-3-4-5-9-10-11-14,1-3-4-5-9-10-11-14,False,False,NO_MOVE,NO_MOVE,Pass
+G11B,B,Prime path TR,r3k3/8/8/8/3R4/8/8/4K3 b kq - 0 1,,h1 rook missing; d1 attacked,1-3-4-5-9-10-14,1-3-4-5-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G12W,W,Prime path TR,4k3/8/8/8/8/8/4p3/R3K3 w KQ - 0 1,,h1 rook missing; enemy pawn on e2,1-3-4-5-9-10-11-12-14,1-3-4-5-9-10-11-12-14,False,False,NO_MOVE,NO_MOVE,Pass
+G12B,B,Prime path TR,r3k3/4P3/8/8/8/8/8/4K3 b kq - 0 1,,h1 rook missing; enemy pawn on e2,1-3-4-5-9-10-12-14,1-3-4-5-9-10-12-14,False,False,NO_MOVE,NO_MOVE,Pass
+G13W,W,Prime path TR,4k3/8/8/8/8/8/8/R3K3 w KQ - 0 1,,h1 rook missing; queen side castle added,1-3-4-5-9-10-11-12-13-14,1-3-4-5-9-10-11-12-13-14,False,True,NO_MOVE,DONE,Pass
+G13B,B,Prime path TR,r3k3/8/8/8/8/8/8/4K3 b kq - 0 1,,h1 rook missing; queen side castle added,1-3-4-5-9-10-12-13-14,1-3-4-5-9-10-12-13-14,False,True,NO_MOVE,DONE,Pass
+G14W,W,Prime path TR,4k3/8/8/5r2/8/8/8/RN2K2R w KQ - 0 1,,f1 attacked; b1/c1/d1 occupied,1-3-4-5-6-9-14,1-3-4-5-6-9-14,False,False,NO_MOVE,NO_MOVE,Pass
+G14B,B,Prime path TR,rn2k2r/8/8/8/5R2/8/8/4K3 b kq - 0 1,,f1 attacked; b1/c1/d1 occupied,1-3-4-5-9-14,1-3-4-5-9-14,False,False,NO_MOVE,NO_MOVE,Pass
+G15W,W,Prime path TR,4k3/8/8/5r2/8/8/8/4K2R w KQ - 0 1,,f1 attacked; a1 rook missing,1-3-4-5-6-9-10-14,1-3-4-5-6-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G15B,B,Prime path TR,4k2r/8/8/8/5R2/8/8/4K3 b kq - 0 1,,f1 attacked; a1 rook missing,1-3-4-5-9-10-14,1-3-4-5-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G16W,W,Prime path TR,4k3/8/8/3r1r2/8/8/8/R3K2R w KQ - 0 1,,f1 attacked; d1 attacked,1-3-4-5-6-9-10-11-14,1-3-4-5-6-9-10-11-14,False,False,NO_MOVE,NO_MOVE,Pass
+G16B,B,Prime path TR,r3k2r/8/8/8/3R1R2/8/8/4K3 b kq - 0 1,,f1 attacked; d1 attacked,1-3-4-5-9-10-14,1-3-4-5-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G17W,W,Prime path TR,4k3/8/8/5r2/8/8/4p3/R3K2R w KQ - 0 1,,f1 attacked; enemy pawn on e2,1-3-4-5-6-9-10-11-12-14,1-3-4-5-6-9-10-11-12-14,False,False,NO_MOVE,NO_MOVE,Pass
+G17B,B,Prime path TR,r3k2r/4P3/8/8/5R2/8/8/4K3 b kq - 0 1,,f1 attacked; enemy pawn on e2,1-3-4-5-9-10-12-14,1-3-4-5-9-10-12-14,False,False,NO_MOVE,NO_MOVE,Pass
+G18W,W,Prime path TR,4k3/8/8/5r2/8/8/8/R3K2R w KQ - 0 1,,f1 attacked; queen side castle added,1-3-4-5-6-9-10-11-12-13-14,1-3-4-5-6-9-10-11-12-13-14,False,True,NO_MOVE,DONE,Pass
+G18B,B,Prime path TR,r3k2r/8/8/8/5R2/8/8/4K3 b kq - 0 1,,f1 attacked; queen side castle added,1-3-4-5-9-10-12-13-14,1-3-4-5-9-10-12-13-14,False,True,NO_MOVE,DONE,Pass
+G19W,W,Prime path TR,4k3/8/8/8/8/8/4p3/RN2K2R w KQ - 0 1,,enemy pawn on e2; b1/c1/d1 occupied,1-3-4-5-6-7-9-14,1-3-4-5-6-7-9-14,False,False,NO_MOVE,NO_MOVE,Pass
+G19B,B,Prime path TR,rn2k2r/4P3/8/8/8/8/8/4K3 b kq - 0 1,,enemy pawn on e2; b1/c1/d1 occupied,1-3-4-5-7-9-14,1-3-4-5-7-9-14,False,False,NO_MOVE,NO_MOVE,Pass
+G20W,W,Prime path TR,4k3/8/8/8/8/8/4p3/4K2R w KQ - 0 1,,enemy pawn on e2; a1 rook missing,1-3-4-5-6-7-9-10-14,1-3-4-5-6-7-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G20B,B,Prime path TR,4k2r/4P3/8/8/8/8/8/4K3 b kq - 0 1,,enemy pawn on e2; a1 rook missing,1-3-4-5-7-9-10-14,1-3-4-5-7-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G21W,W,Prime path TR,4k3/8/8/3r4/8/8/4p3/R3K2R w KQ - 0 1,,enemy pawn on e2; d1 attacked,1-3-4-5-6-7-9-10-11-14,1-3-4-5-6-7-9-10-11-14,False,False,NO_MOVE,NO_MOVE,Pass
+G21B,B,Prime path TR,r3k2r/4P3/8/8/3R4/8/8/4K3 b kq - 0 1,,enemy pawn on e2; d1 attacked,1-3-4-5-7-9-10-14,1-3-4-5-7-9-10-14,False,False,NO_MOVE,NO_MOVE,Pass
+G22W,W,Prime path TR,4k3/8/8/8/8/8/4p3/R3K2R w KQ - 0 1,,enemy pawn on e2; enemy pawn on e2,1-3-4-5-6-7-9-10-11-12-14,1-3-4-5-6-7-9-10-11-12-14,False,False,NO_MOVE,NO_MOVE,Pass
+G22B,B,Prime path TR,r3k2r/4P3/8/8/8/8/8/4K3 b kq - 0 1,,enemy pawn on e2; enemy pawn on e2,1-3-4-5-7-9-10-12-14,1-3-4-5-7-9-10-12-14,False,False,NO_MOVE,NO_MOVE,Pass
+G23W,W,Prime path TR,4k3/8/8/8/8/8/8/RN2K2R w KQ - 0 1,,king side castle added; b1/c1/d1 occupied,1-3-4-5-6-7-8-9-14,1-3-4-5-6-7-8-9-14,True,False,DONE,NO_MOVE,Pass
+G23B,B,Prime path TR,rn2k2r/8/8/8/8/8/8/4K3 b kq - 0 1,,king side castle added; b1/c1/d1 occupied,1-3-4-5-7-8-9-14,1-3-4-5-7-8-9-14,True,False,DONE,NO_MOVE,Pass
+G24W,W,Prime path TR,4k3/8/8/8/8/8/8/4K2R w KQ - 0 1,,king side castle added; a1 rook missing,1-3-4-5-6-7-8-9-10-14,1-3-4-5-6-7-8-9-10-14,True,False,DONE,NO_MOVE,Pass
+G24B,B,Prime path TR,4k2r/8/8/8/8/8/8/4K3 b kq - 0 1,,king side castle added; a1 rook missing,1-3-4-5-7-8-9-10-14,1-3-4-5-7-8-9-10-14,True,False,DONE,NO_MOVE,Pass
+G25W,W,Prime path TR,4k3/8/8/3r4/8/8/8/R3K2R w KQ - 0 1,,king side castle added; d1 attacked,1-3-4-5-6-7-8-9-10-11-14,1-3-4-5-6-7-8-9-10-11-14,True,False,DONE,NO_MOVE,Pass
+G25B,B,Prime path TR,r3k2r/8/8/8/3R4/8/8/4K3 b kq - 0 1,,king side castle added; d1 attacked,1-3-4-5-7-8-9-10-14,1-3-4-5-7-8-9-10-14,True,False,DONE,NO_MOVE,Pass
+G26W,W,Prime path TR,4k3/8/8/8/8/8/8/R3K2R w KQ - 0 1,,king side castle added; queen side castle added,1-3-4-5-6-7-8-9-10-11-12-13-14,1-3-4-5-6-7-8-9-10-11-12-13-14,True,True,DONE,DONE,Pass
+G26B,B,Prime path TR,r3k2r/8/8/8/8/8/8/4K3 b kq - 0 1,,king side castle added; queen side castle added,1-3-4-5-7-8-9-10-12-13-14,1-3-4-5-7-8-9-10-12-13-14,True,True,DONE,DONE,Pass
+G27W,W,Specification check,4k3/8/8/8/8/8/8/R3K2R w Q - 0 1,,Only queen-side right in FEN,(oracle decides),1-3-4-5-6-7-8-9-10-11-12-13-14,False,True,DONE,DONE,Fail
+G27B,B,Specification check,r3k2r/8/8/8/8/8/8/4K3 b q - 0 1,,Only queen-side right in FEN,(oracle decides),1-3-4-5-7-8-9-10-12-13-14,False,True,DONE,DONE,Fail
+G28W,W,Specification check,4k3/8/8/8/8/8/8/R3K2R w K - 0 1,,Only king-side right in FEN,(oracle decides),1-3-4-5-6-7-8-9-10-11-12-13-14,True,False,DONE,DONE,Fail
+G28B,B,Specification check,r3k2r/8/8/8/8/8/8/4K3 b k - 0 1,,Only king-side right in FEN,(oracle decides),1-3-4-5-7-8-9-10-12-13-14,True,False,DONE,DONE,Fail
+G29W,W,Specification check,4k3/8/8/8/8/8/8/R3K2N w KQ - 0 1,,Knight on h1 instead of rook,(oracle decides),1-3-4-5-6-9-10-11-12-13-14,False,True,NO_MOVE,DONE,Pass
+G29B,B,Specification check,r3k2n/8/8/8/8/8/8/4K3 b kq - 0 1,,Knight on h1 instead of rook,(oracle decides),1-3-4-5-9-10-12-13-14,False,True,NO_MOVE,DONE,Pass

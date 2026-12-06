@@ -1,0 +1,31 @@
+digraph W {
+ graph [rankdir=TB, fontname="Helvetica", fontsize=12, nodesep=0.35, ranksep=0.32, label="Figure 1. CFG of WhitePlayer.calculateKingCastles() (14 nodes, 22 edges, V(G) = 11)", labelloc=b];
+ node [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#eef3fb", color="#3b5b8c"];
+ edge [fontname="Helvetica", fontsize=9, color="#555555"];
+ n1 [label="1: hasCastlingRights()?\n(!inCheck && !castled && (K || Q right))", shape=diamond, fillcolor="#fff4d6"];
+ n2 [label="2: return empty list", fillcolor="#e8e8e8"];
+ n3 [label="3: king first move && on e1 && !inCheck?", shape=diamond, fillcolor="#fff4d6"];
+ n4 [label="4: f1 and g1 empty?", shape=diamond, fillcolor="#fff4d6"];
+ n5 [label="5: h1 rook present && first move?", shape=diamond, fillcolor="#fff4d6"];
+ n6 [label="6: f1, g1 not attacked && h1 is ROOK?", shape=diamond, fillcolor="#fff4d6"];
+ n7 [label="7: no enemy pawn on e2?", shape=diamond, fillcolor="#fff4d6"];
+ n8 [label="8: add king-side castle", fillcolor="#dff2e1"];
+ n9 [label="9: b1, c1, d1 empty?", shape=diamond, fillcolor="#fff4d6"];
+ n10 [label="10: a1 rook present && first move?", shape=diamond, fillcolor="#fff4d6"];
+ n11 [label="11: c1, d1 not attacked && a1 is ROOK?", shape=diamond, fillcolor="#fff4d6"];
+ n12 [label="12: no enemy pawn on e2?", shape=diamond, fillcolor="#fff4d6"];
+ n13 [label="13: add queen-side castle", fillcolor="#dff2e1"];
+ n14 [label="14: return castle list", fillcolor="#e8e8e8"];
+ n1->n2 [label="F"]; n1->n3 [label="T"];
+ n3->n4 [label="T"]; n3->n14 [label="F"];
+ n4->n5 [label="T"]; n4->n9 [label="F"];
+ n5->n6 [label="T"]; n5->n9 [label="F"];
+ n6->n7 [label="T"]; n6->n9 [label="F"];
+ n7->n8 [label="T"]; n7->n9 [label="F"];
+ n8->n9;
+ n9->n10 [label="T"]; n9->n14 [label="F"];
+ n10->n11 [label="T"]; n10->n14 [label="F"];
+ n11->n12 [label="T"]; n11->n14 [label="F"];
+ n12->n13 [label="T"]; n12->n14 [label="F"];
+ n13->n14;
+}
